@@ -1,0 +1,18 @@
+/* h2{
+    text-align: center;
+} */
+form{
+    border: 2px solid black;
+    
+    text-align: center;
+    top: 50px;
+    line-height: 30px;
+    display: inline-block;
+    /* margin: 0px;
+    padding: 0px; */
+    border-radius: 20px;
+    background-color:antiquewhite;
+}
+.gen{
+    left: 10px;
+}
